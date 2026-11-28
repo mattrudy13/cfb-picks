@@ -7233,7 +7233,7 @@
      "modelProb": 0.516148287870273,
      "why": "Model Oregon -16.5 vs market -12.5, a 3.9-pt gap; trusting 17% of it in this kind of game leaves Oregon by 0.7",
      "closeMarket": -13.5,
-     "closeAt": "2026-11-28T14:21:38.576Z"
+     "closeAt": "2026-11-28T21:28:14.617Z"
     },
     {
      "gameId": 401856761,
@@ -7481,7 +7481,7 @@
      "modelProb": 0.5339122122214078,
      "why": "Model Vanderbilt +17 vs market +12, a 5.2-pt gap; trusting 17% of it in this kind of game leaves Tennessee by 0.9",
      "closeMarket": 13.5,
-     "closeAt": "2026-11-28T14:21:38.576Z"
+     "closeAt": "2026-11-28T21:28:14.617Z"
     },
     {
      "gameId": 401856763,
@@ -7642,5 +7642,5 @@
    ]
   }
  },
- "updated": "2026-11-28T14:21:38.625Z"
+ "updated": "2026-11-28T21:28:14.654Z"
 }
