@@ -7202,7 +7202,17 @@
      "closeAt": "2026-11-27T23:14:35.317Z",
      "result": "W",
      "profit": 100,
-     "score": "Texas 16, Texas A&M 6"
+     "score": "Texas 16, Texas A&M 6",
+     "close": {
+      "source": "cfbd",
+      "books": [
+       "draftkings"
+      ],
+      "skipped": [],
+      "posted": 7.5,
+      "closed": 10
+     },
+     "clvClose": 2.5
     },
     {
      "gameId": 401858541,
@@ -7236,7 +7246,10 @@
      "modelProb": 0.516148287870273,
      "why": "Model Oregon -16.5 vs market -12.5, a 3.9-pt gap; trusting 17% of it in this kind of game leaves Oregon by 0.7",
      "closeMarket": -13.5,
-     "closeAt": "2026-11-28T21:28:14.617Z"
+     "closeAt": "2026-11-28T21:28:14.617Z",
+     "result": "L",
+     "profit": -100,
+     "score": "Washington 33, Oregon 27"
     },
     {
      "gameId": 401856761,
@@ -7334,7 +7347,17 @@
      "closeAt": "2026-11-27T23:14:35.317Z",
      "result": "W",
      "profit": 89.28571428571429,
-     "score": "West Virginia 28, Utah 52"
+     "score": "West Virginia 28, Utah 52",
+     "close": {
+      "source": "cfbd",
+      "books": [
+       "draftkings"
+      ],
+      "skipped": [],
+      "posted": -21,
+      "closed": -24.5
+     },
+     "clvClose": 3.5
     },
     {
      "gameId": 401858311,
@@ -7496,7 +7519,10 @@
      "modelProb": 0.5339122122214078,
      "why": "Model Vanderbilt +17 vs market +12, a 5.2-pt gap; trusting 17% of it in this kind of game leaves Tennessee by 0.9",
      "closeMarket": 13.5,
-     "closeAt": "2026-11-28T21:28:14.617Z"
+     "closeAt": "2026-11-28T21:28:14.617Z",
+     "result": "W",
+     "profit": 90.9090909090909,
+     "score": "Tennessee 26, Vanderbilt 12"
     },
     {
      "gameId": 401856763,
@@ -7606,7 +7632,17 @@
      "closeAt": "2026-11-27T15:21:14.842Z",
      "result": "W",
      "profit": 87.71929824561403,
-     "score": "Tulsa 22, UTSA 28"
+     "score": "Tulsa 22, UTSA 28",
+     "close": {
+      "source": "cfbd",
+      "books": [
+       "draftkings"
+      ],
+      "skipped": [],
+      "posted": 1.5,
+      "closed": 1.5
+     },
+     "clvClose": 0
     },
     {
      "gameId": 401858536,
@@ -7661,7 +7697,17 @@
      "closeAt": "2026-11-27T15:21:14.842Z",
      "result": "W",
      "profit": 90.9090909090909,
-     "score": "Nebraska 7, Iowa 31"
+     "score": "Nebraska 7, Iowa 31",
+     "close": {
+      "source": "cfbd",
+      "books": [
+       "draftkings"
+      ],
+      "skipped": [],
+      "posted": -3.5,
+      "closed": -3.5
+     },
+     "clvClose": 0
     }
    ]
   }
