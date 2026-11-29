@@ -7199,7 +7199,10 @@
      "modelProb": 0.5132515904608357,
      "why": "Model Texas A&M +10.5 vs market +7.5, a 3.2-pt gap; trusting 17% of it in this kind of game leaves Texas by 0.5",
      "closeMarket": 10.75,
-     "closeAt": "2026-11-27T23:14:35.317Z"
+     "closeAt": "2026-11-27T23:14:35.317Z",
+     "result": "W",
+     "profit": 100,
+     "score": "Texas 16, Texas A&M 6"
     },
     {
      "gameId": 401858541,
@@ -7273,7 +7276,10 @@
      "modelProb": 0.520115841675207,
      "why": "Model Kentucky +3.5 vs market -1.5, a 4.8-pt gap; trusting 17% of it in this kind of game leaves Louisville by 0.8",
      "closeMarket": 2.75,
-     "closeAt": "2026-11-28T14:21:38.576Z"
+     "closeAt": "2026-11-28T14:21:38.576Z",
+     "result": "L",
+     "profit": -100,
+     "score": "Louisville 21, Kentucky 24"
     },
     {
      "gameId": 401856880,
@@ -7325,7 +7331,10 @@
      "modelProb": 0.52284430880205,
      "why": "Model Utah -26 vs market -20.5, a 5.5-pt gap; trusting 17% of it in this kind of game leaves Utah by 0.9",
      "closeMarket": -25.5,
-     "closeAt": "2026-11-27T23:14:35.317Z"
+     "closeAt": "2026-11-27T23:14:35.317Z",
+     "result": "W",
+     "profit": 89.28571428571429,
+     "score": "West Virginia 28, Utah 52"
     },
     {
      "gameId": 401858311,
@@ -7377,7 +7386,10 @@
      "modelProb": 0.5156499054718603,
      "why": "Model Miami -29 vs market -25.5, a 3.7-pt gap; trusting 17% of it in this kind of game leaves Miami by 0.6",
      "closeMarket": -24.5,
-     "closeAt": "2026-11-28T14:21:38.576Z"
+     "closeAt": "2026-11-28T14:21:38.576Z",
+     "result": "W",
+     "profit": 94.33962264150944,
+     "score": "Boston College 11, Miami 45"
     },
     {
      "gameId": 401858543,
@@ -7429,7 +7441,10 @@
      "modelProb": 0.5490449209989611,
      "why": "Model UCLA -3 vs market +7.5, a 10.3-pt gap; trusting 17% of it in this kind of game leaves UCLA by 1.7",
      "closeMarket": 5.25,
-     "closeAt": "2026-11-28T14:21:38.576Z"
+     "closeAt": "2026-11-28T14:21:38.576Z",
+     "result": "L",
+     "profit": -100,
+     "score": "USC 45, UCLA 10"
     },
     {
      "gameId": 401856765,
@@ -7533,7 +7548,10 @@
      "modelProb": 0.5315186976054717,
      "why": "Model Missouri +1.5 vs market -1.5, a 3.1-pt gap; trusting 17% of it in this kind of game leaves Oklahoma by 0.5",
      "closeMarket": -1.5,
-     "closeAt": "2026-11-28T14:21:38.576Z"
+     "closeAt": "2026-11-28T14:21:38.576Z",
+     "result": "W",
+     "profit": 86.95652173913044,
+     "score": "Oklahoma 34, Missouri 31"
     },
     {
      "gameId": 401862840,
@@ -7585,7 +7603,10 @@
      "modelProb": 0.523532607094336,
      "why": "Model UTSA -5 vs market +1.5, a 6.4-pt gap; trusting 11% of it in this kind of game leaves UTSA by 0.7",
      "closeMarket": 1.25,
-     "closeAt": "2026-11-27T15:21:14.842Z"
+     "closeAt": "2026-11-27T15:21:14.842Z",
+     "result": "W",
+     "profit": 87.71929824561403,
+     "score": "Tulsa 22, UTSA 28"
     },
     {
      "gameId": 401858536,
@@ -7637,7 +7658,10 @@
      "modelProb": 0.5140056774363637,
      "why": "Model Iowa -7 vs market -3.5, a 3.3-pt gap; trusting 17% of it in this kind of game leaves Iowa by 0.6",
      "closeMarket": -3.5,
-     "closeAt": "2026-11-27T15:21:14.842Z"
+     "closeAt": "2026-11-27T15:21:14.842Z",
+     "result": "W",
+     "profit": 90.9090909090909,
+     "score": "Nebraska 7, Iowa 31"
     }
    ]
   }
