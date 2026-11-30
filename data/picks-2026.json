@@ -7249,7 +7249,17 @@
      "closeAt": "2026-11-28T21:28:14.617Z",
      "result": "L",
      "profit": -100,
-     "score": "Washington 33, Oregon 27"
+     "score": "Washington 33, Oregon 27",
+     "close": {
+      "source": "cfbd",
+      "books": [
+       "draftkings"
+      ],
+      "skipped": [],
+      "posted": -12.5,
+      "closed": -13.5
+     },
+     "clvClose": 1
     },
     {
      "gameId": 401856761,
@@ -7487,7 +7497,17 @@
      "closeAt": "2026-11-28T14:21:38.576Z",
      "result": "L",
      "profit": -100,
-     "score": "USC 45, UCLA 10"
+     "score": "USC 45, UCLA 10",
+     "close": {
+      "source": "cfbd",
+      "books": [
+       "draftkings"
+      ],
+      "skipped": [],
+      "posted": 7,
+      "closed": 4
+     },
+     "clvClose": 3
     },
     {
      "gameId": 401856765,
@@ -7542,7 +7562,17 @@
      "closeAt": "2026-11-28T21:28:14.617Z",
      "result": "W",
      "profit": 90.9090909090909,
-     "score": "Tennessee 26, Vanderbilt 12"
+     "score": "Tennessee 26, Vanderbilt 12",
+     "close": {
+      "source": "cfbd",
+      "books": [
+       "draftkings"
+      ],
+      "skipped": [],
+      "posted": 11.5,
+      "closed": 14
+     },
+     "clvClose": 2.5
     },
     {
      "gameId": 401856763,
@@ -7597,7 +7627,17 @@
      "closeAt": "2026-11-28T14:21:38.576Z",
      "result": "W",
      "profit": 86.95652173913044,
-     "score": "Oklahoma 34, Missouri 31"
+     "score": "Oklahoma 34, Missouri 31",
+     "close": {
+      "source": "cfbd",
+      "books": [
+       "draftkings"
+      ],
+      "skipped": [],
+      "posted": -2.5,
+      "closed": 1.5
+     },
+     "clvClose": 4
     },
     {
      "gameId": 401862840,
