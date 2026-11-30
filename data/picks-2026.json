@@ -7730,7 +7730,115 @@
      "clvClose": 0
     }
    ]
+  },
+  "14": {
+   "picks": [
+    {
+     "gameId": 401869545,
+     "week": 14,
+     "kickoff": "2026-12-05T21:00:00Z",
+     "home": "Georgia",
+     "away": "Texas",
+     "takenAt": "2026-11-30T02:20:59.444Z",
+     "model": "v3",
+     "status": "provisional",
+     "shadow": false,
+     "books": {
+      "draftkings": {
+       "homeMl": -340,
+       "awayMl": 270,
+       "homeLine": -9.5,
+       "awayLine": 9.5
+      },
+      "fanduel": {
+       "homeMl": -360,
+       "awayMl": 280,
+       "homeLine": -9.5,
+       "awayLine": 9.5
+      },
+      "betmgm": {
+       "homeMl": -350,
+       "awayMl": 280,
+       "homeLine": -9.5,
+       "awayLine": 9.5
+      },
+      "betrivers": {
+       "homeMl": -360,
+       "awayMl": 265,
+       "homeLine": -9.5,
+       "awayLine": 9.5
+      }
+     },
+     "cat": "spread",
+     "side": "away",
+     "team": "Texas",
+     "line": 9.5,
+     "price": -106,
+     "book": "fanduel",
+     "modelLine": -6.399129801997274,
+     "marketLine": -9.5,
+     "edge": 0.5275643513396651,
+     "rawEdge": 3.100870198002726,
+     "trust": 0.17013429058703258,
+     "modelProb": 0.5130016639703598,
+     "why": "Model Georgia -6.5 vs market -9.5, a 3.1-pt gap; trusting 17% of it in this kind of game leaves Texas by 0.5",
+     "closeMarket": -9.5,
+     "closeAt": "2026-11-30T02:20:59.444Z"
+    },
+    {
+     "gameId": 401869534,
+     "week": 14,
+     "kickoff": "2026-12-06T01:00:00Z",
+     "home": "UCLA",
+     "away": "Indiana",
+     "takenAt": "2026-11-30T02:20:59.444Z",
+     "model": "v3",
+     "status": "provisional",
+     "shadow": false,
+     "books": {
+      "draftkings": {
+       "awayMl": -575,
+       "homeMl": 425,
+       "awayLine": -14,
+       "homeLine": 14
+      },
+      "fanduel": {
+       "awayMl": -670,
+       "homeMl": 490,
+       "awayLine": -13.5,
+       "homeLine": 13.5
+      },
+      "betmgm": {
+       "awayMl": -600,
+       "homeMl": 450,
+       "awayLine": -14,
+       "homeLine": 14
+      },
+      "betrivers": {
+       "awayMl": -560,
+       "homeMl": 390,
+       "awayLine": -14,
+       "homeLine": 14
+      }
+     },
+     "cat": "spread",
+     "side": "home",
+     "team": "UCLA",
+     "line": 14,
+     "price": -110,
+     "book": "betrivers",
+     "modelLine": 7.682959151396574,
+     "marketLine": 14,
+     "edge": 1.0747452633864503,
+     "rawEdge": 6.317040848603426,
+     "trust": 0.17013429058703258,
+     "modelProb": 0.5264719624238104,
+     "why": "Model UCLA +7.5 vs market +14, a 6.3-pt gap; trusting 17% of it in this kind of game leaves UCLA by 1.1",
+     "closeMarket": 14,
+     "closeAt": "2026-11-30T02:20:59.444Z"
+    }
+   ]
   }
  },
- "updated": "2026-11-28T21:28:14.654Z"
+ "updated": "2026-11-30T02:20:59.483Z"
 }
