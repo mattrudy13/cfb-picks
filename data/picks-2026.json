@@ -7823,7 +7823,7 @@
      "modelProb": 0.5130016639703598,
      "why": "Model Georgia -6.5 vs market -9.5, a 3.1-pt gap; trusting 17% of it in this kind of game leaves Texas by 0.5",
      "closeMarket": -9.5,
-     "closeAt": "2026-12-01T15:21:21.662Z"
+     "closeAt": "2026-12-02T12:52:34.489Z"
     },
     {
      "gameId": 401869534,
@@ -7874,11 +7874,11 @@
      "trust": 0.17013429058703258,
      "modelProb": 0.5264719624238104,
      "why": "Model UCLA +7.5 vs market +14, a 6.3-pt gap; trusting 17% of it in this kind of game leaves UCLA by 1.1",
-     "closeMarket": 14,
-     "closeAt": "2026-12-01T15:21:21.662Z"
+     "closeMarket": -13.75,
+     "closeAt": "2026-12-02T12:52:34.489Z"
     }
    ]
   }
  },
- "updated": "2026-12-01T15:21:21.711Z"
+ "updated": "2026-12-02T12:52:34.540Z"
 }
