@@ -363,6 +363,37 @@ rest of 2026.
   not at the opener itself, so a 2027 live record will catch less of each move than this test does (the
   same gap v3 has).
 
+### Model v4 results (2026-12-24)
+
+`node scripts/backtest-v4.mjs --fit`, then `--test` → `data/backtest-v4.json`. **Pass bar: met.** The fit was
+committed (56bd7f6) before the one test run. It ran later than planned (Dec 24, not before Dec 5), which
+doesn't affect the holdout: `--fit` never opens a 2026 file and gives the same numbers with those files removed.
+
+**Fit (2021–2025, 3,723 games):** X = 1 point, `c` = [0.34, −0.25, −0.27, 0.03, −0.08]. So the market closes about
+a third of the model's gap in Power 4 games and under a tenth in games with a G5 team, and nearly every pick is
+Power 4 vs Power 4.
+
+| | Picks | Move to the close | 95% lower bound | ATS at opener | ATS at close | ROI |
+|---|---|---|---|---|---|---|
+| Walk-forward 2022–2025 | 258 | +2.32 | +1.95 | 58.6% | 49.8% | +11.9% |
+| **2026 (the test)** | **144** | **+2.53** | **+2.00** | **50.3%** (72–71–1) | **46.8%** | **−3.9%** |
+| 2026, cautious | 142 | +1.88 | +1.33 | 46.1% | 44.9% | −12.0% |
+| 2026, v3 for comparison | 79 | +3.12 | +2.35 | 46.8% | 42.1% | −10.6% |
+
+By week, by game type and by threshold: in the JSON. Bowls and the CFP aren't scored yet (the raw files hold
+regular-season games only); they don't count toward the result.
+
+**The pass doesn't show an edge we can bet.** Checked after the test, on the per-game ledger
+(`build-ledger.mjs`), so this is a diagnosis and not part of the decision:
+- **Most of the move is over before our first snapshot.** 98 of the 144 picks have snapshots (weeks 7+). On
+  DraftKings' line they moved +2.97 from opener to close: **+2.54 before our first snapshot** (usually about
+  six days before kickoff) and **+0.43 after it** (lower bound −0.24). Example: Nebraska at Oregon opened at
+  −21.5, was −7 at our first snapshot and closed at −6.5.
+- **Run the way picks are really posted, v4 went 50–62–1** in weeks 7+ (113 picks locked at the first snapshot
+  that qualified), with a move to the close of +0.64 (lower bound +0.12). Live v3 is at +0.98 on 86 picks.
+- **The pass bar asked the wrong question for betting.** It measured the move from CFBD's opener. The next
+  pre-registration should measure from the first line we can actually get.
+
 ## Picks
 
 - **Spreads (decided):** every FBS-vs-FBS game where the **trusted edge** (the game's trust factor × the model

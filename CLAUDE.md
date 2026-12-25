@@ -19,6 +19,7 @@ record new decisions there.
 node scripts/build-data.mjs --offline   # rebuild data/<season>.json from data/raw/ (no API calls)
 python3 -m http.server 8000             # serve the site at http://localhost:8000
 node scripts/backtest-v3.mjs            # rerun the v3 backtest → data/backtest-v3.json
+node --test                             # unit tests for v4's pick rule (scripts/move-model.mjs)
 node scripts/backtest-v2.mjs            # v2 backtest (~12 s) → data/backtest-v2.json
 node scripts/stamp-assets.mjs           # required after editing common.js or style.css
 node scripts/stamp-assets.mjs --check   # what CI runs on push
@@ -26,8 +27,8 @@ NOW=<iso> node scripts/record-picks.mjs # pretend it's another time (also works 
 node scripts/build-ledger.mjs           # per-game research ledger from git history (local only, gitignored)
 ```
 
-There is no test suite or linter. Verify changes by running the scripts and checking the JSON diff,
-then the pages in a browser.
+`node --test` only covers v4's pick rule, and there's no linter. Verify other changes by running the
+scripts and checking the JSON diff, then the pages in a browser.
 
 - Live runs need `CFBD_API_KEY` / `ODDS_API_KEY`. Both are free tiers and CFBD's quota is **shared with h2h**, so
   avoid unnecessary live calls; prefer `--offline`. The Odds API key is this project's own (te-tracker has
@@ -71,9 +72,9 @@ model spread −M.
 - Each pick records its `model`; picks without one are v2. Records are kept separate per model.
 - CLV that counts is `clvClose`, set by `grade-picks` from CFBD's closing lines (`data/raw/lines-<season>.json`),
   compared book by book against the `books` saved on the pick at posting. See SPEC.md, "Picks".
-- v4 (predict the line move) is pre-registered in SPEC.md, "Model v4", with 2026 as its holdout. Its
-  backtest runs in two steps (`--fit` committed before `--test`); don't compute anything v4-like on 2026
-  before then.
+- v4 (predict the line move) passed its one 2026 test on 2026-12-24 (SPEC.md, "Model v4 results"), but most of
+  the move it predicts happens before our first odds snapshot. It isn't wired into `build-data` or
+  `record-picks`. `backtest-v4.mjs` refuses to run again; 2026 is used up as a holdout.
 - Status: v3 picks are "provisional" until the live record shows `clvClose` > 0 over ≥ 100 spread picks.
 - Moneyline recording is off (`RECORD_MONEYLINES = false` in `record-picks.mjs`, since 2026-10-11);
   already-recorded moneylines are still graded.

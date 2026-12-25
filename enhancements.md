@@ -17,7 +17,9 @@ Done 2026-10-12:
 
 Next, in date order:
 1. **Pre-register v4 before the 2026 season ends.** Done 2026-11-15: SPEC.md, "Model v4" (predict the line
-   move). Next: write `scripts/backtest-v4.mjs`, commit its `--fit` output, then run `--test` from ~Dec 14.
+   move). Tested 2026-12-24: passed, but +2.54 of a +2.97-point move is gone before our first snapshot.
+2. **Decide v4's role for 2027, before the season.** The pre-registered plan makes it the live (provisional)
+   model. The useful fix is getting lines earlier: find out when openers post and snapshot then.
 
 ## Gaps found (fixed 2026-10-12)
 
