@@ -408,7 +408,7 @@ spread on 12 of v4's picks. Those endpoints show no prices.
   weeks 8–12 plus a second in week 8. They're priced before this week's games are played.
 - **Everything else: overnight Saturday to Sunday noon.** DraftKings or FanDuel was up by 1–2 AM Sunday for three
   of six games checked. For the other three FanDuel and Fanatics were up by 9 AM and DraftKings by 11 AM–noon.
-- **Our first full snapshot is Sunday 9 PM.** In weeks 8–13, 78 of v4's 82 picks had odds by 9 AM that Sunday. 42
+- **Our first full snapshot is Sunday 9 PM.** In weeks 8–13, 80 of v4's 82 picks had odds by 9 AM that Sunday. 42
   of them were up before the previous weekend's games finished, and those hold half of the move we missed.
 - **The model can run by Sunday morning.** CFBD had all or nearly all of Saturday's results and stats between
   4 and 10 AM in the weeks with a run that early.
