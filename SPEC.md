@@ -383,16 +383,38 @@ Power 4 vs Power 4.
 By week, by game type and by threshold: in the JSON. Bowls and the CFP aren't scored yet (the raw files hold
 regular-season games only); they don't count toward the result.
 
-**The pass doesn't show an edge we can bet.** Checked after the test, on the per-game ledger
-(`build-ledger.mjs`), so this is a diagnosis and not part of the decision:
+**The pass doesn't show an edge we can bet.** Checked after the test with `scripts/check-opener.mjs` (reads the
+per-game ledger), so this is a diagnosis and not part of the decision. Corrected 2026-12-25: the first version
+counted a home/away swap in week 14 (below) as a 28-point line move.
 - **Most of the move is over before our first snapshot.** 98 of the 144 picks have snapshots (weeks 7+). On
-  DraftKings' line they moved +2.97 from opener to close: **+2.54 before our first snapshot** (usually about
-  six days before kickoff) and **+0.43 after it** (lower bound −0.24). Example: Nebraska at Oregon opened at
+  DraftKings' line they moved +2.97 from opener to close: **+2.26 before our first snapshot** (usually about
+  six days before kickoff) and **+0.72 after it** (lower bound +0.24). Example: Nebraska at Oregon opened at
   −21.5, was −7 at our first snapshot and closed at −6.5.
 - **Run the way picks are really posted, v4 went 50–62–1** in weeks 7+ (113 picks locked at the first snapshot
-  that qualified), with a move to the close of +0.64 (lower bound +0.12). Live v3 is at +0.98 on 86 picks.
+  that qualified), with a move to the close of +0.39 (lower bound +0.07).
 - **The pass bar asked the wrong question for betting.** It measured the move from CFBD's opener. The next
   pre-registration should measure from the first line we can actually get.
+
+**Known bug: a home/away swap in one live pick.** CFBD listed UCLA as home for the week 14 title game when the v3
+pick posted (UCLA +14), then switched to Indiana. The pick's win is graded right, but its `clvClose` compares
+opposite sides: it's stored as +28 and should be 0. That makes live v3's average move +0.98 instead of +0.65
+(86 picks; lower bound +0.23, not +0.31). Not fixed yet.
+
+### When openers post (checked 2026-12-25)
+
+From The Odds API's free history endpoints: which games had odds at 119 times in 2026, and which books offered a
+spread on 12 of v4's picks. Those endpoints show no prices.
+- **Next week's big games: Wednesday, 6–7 PM ET.** DraftKings was first in all six games checked, one in each of
+  weeks 8–12 plus a second in week 8. They're priced before this week's games are played.
+- **Everything else: overnight Saturday to Sunday noon.** DraftKings or FanDuel was up by 1–2 AM Sunday for three
+  of six games checked. For the other three FanDuel and Fanatics were up by 9 AM and DraftKings by 11 AM–noon.
+- **Our first full snapshot is Sunday 9 PM.** In weeks 8–13, 78 of v4's 82 picks had odds by 9 AM that Sunday. 42
+  of them were up before the previous weekend's games finished, and those hold half of the move we missed.
+- **The model can run by Sunday morning.** CFBD had all or nearly all of Saturday's results and stats between
+  4 and 10 AM in the weeks with a run that early.
+- **Not known yet:** how fast the line moves after it posts, so how much is left at 9 AM Sunday, or on Wednesday
+  night. Picks our Friday and Saturday snapshots would have locked a week early went 16–10 and moved +0.75, but
+  that's 26 picks with a lower bound of −0.20.
 
 ## Picks
 

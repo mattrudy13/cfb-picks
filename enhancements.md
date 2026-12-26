@@ -17,9 +17,15 @@ Done 2026-10-12:
 
 Next, in date order:
 1. **Pre-register v4 before the 2026 season ends.** Done 2026-11-15: SPEC.md, "Model v4" (predict the line
-   move). Tested 2026-12-24: passed, but +2.54 of a +2.97-point move is gone before our first snapshot.
-2. **Decide v4's role for 2027, before the season.** The pre-registered plan makes it the live (provisional)
-   model. The useful fix is getting lines earlier: find out when openers post and snapshot then.
+   move). Tested 2026-12-24: passed, but +2.26 of a +2.97-point move is gone before our first snapshot.
+2. **Fix the home/away swap in `grade-picks`.** CFBD can switch sides after a pick posts (UCLA–Indiana, week 14),
+   which stored a line move of +28 instead of 0. Turn the lines around when the pick's home team isn't CFBD's.
+3. **Snapshot when openers post, from August 2027.** Wednesday 7:20 PM, Sunday 5:20 AM, 9:20 AM and 12:20 PM ET
+   (SPEC.md, "When openers post"). About 35 more of the 500 free credits a month. Change `snapshot-odds.yml`
+   and hub's Worker together.
+4. **Decide v4's role for 2027, before the season.** On hold until lines are measured from when they post. One paid
+   month of The Odds API ($30, 20,000 credits) has timestamped lines back to 2020, enough for about 23 looks a
+   week over 2021–2026. Fit on those with 2027 as the holdout.
 
 ## Gaps found (fixed 2026-10-12)
 
